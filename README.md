@@ -123,4 +123,4 @@ npm run dev
 *The Dashboard will be accessible at `http://localhost:5173`.*
 
 ---
-*Created by Mostafa Ayman, Mayer Romany, Basmala Abo Elhamed, Menna Mohamed. For internal enterprise use.*
+*Created by Menna Mohamed, Mostafa Ayman, Mayer Romany, Basmala Abo Elhamed. For internal enterprise use.*
